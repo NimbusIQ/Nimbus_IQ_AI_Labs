@@ -1,0 +1,8 @@
+{
+  "name": "Nimbus IQ AI Research Lab",
+  "description": "A comprehensive suite of AI tools powered by the Gemini API. Explore capabilities like image and video generation, real-time voice conversations, advanced text analysis with grounding, and more in this all-in-one AI automation platform.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
